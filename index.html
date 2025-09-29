@@ -1,0 +1,139 @@
+<!-- O Doctype e a estrutura básica do HTML5 -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Metadados essenciais para o navegador -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+
+    <!-- Link para a folha de estilos CSS externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho fixo com a navegação principal -->
+    <header>
+        <nav>
+            <!-- Lista de links que direcionam para as seções da página -->
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main>
+        <!-- Seção de Início (Boas-vindas) -->
+        <!-- Cada seção tem um 'id' único que corresponde ao 'href' do menu de navegação -->
+        <section id="inicio">
+            <div class="container">
+                <h1>Bem-vindo ao meu Portfólio</h1>
+                <p>Estudante de Engenharia de Software apaixonado por transformar ideias em realidade digital.</p>
+            </div>
+        </section>
+
+        <!-- Seção Sobre Mim -->
+        <section id="sobre">
+            <div class="container">
+                <h2>Sobre Mim</h2>
+                <div class="sobre-container">
+                    <img src="images/profile-photo.jpg" alt="Foto de Leonardo Antonini" class="profile-photo">
+                    <div class="sobre-texto">
+                        <p>Olá! Meu nome é Leonardo, tenho 26 anos e resido em Alvorada-RS.</p>
+                        <p>Atualmente, curso o terceiro semestre de Engenharia de Software e atuo como estagiário de Suporte Interno na Scunna, uma empresa especializada em cibersegurança. Essa experiência despertou meu grande interesse pela área, um campo que venho explorando ativamente através de cursos para aprofundar minhas habilidades.</p>
+                        <p>Possuo conhecimentos em tecnologias de desenvolvimento web como <strong>HTML, CSS e JavaScript</strong>, além de <strong>banco de dados</strong> e fundamentos de <strong>infraestrutura de redes</strong>.</p>
+                        <p>Fora da tecnologia, meus hobbies incluem apreciar um bom café, viajar, estudar o mercado de investimentos, ler e caminhar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Formação -->
+        <section id="formacao">
+            <div class="container">
+                <h2>Formação</h2>
+                                <div class="formacao-container">
+                    <div class="formacao-item">
+                        <h3>Educação</h3>
+                        <p><strong>Engenharia de Software</strong> (Cursando)<br>
+                        Uninter | 2024 - 2028</p>
+                    </div>
+                    <div class="formacao-item">
+                        <h3>Cursos e Certificações</h3>
+                        <ul>
+                            <li>Modelagem de Dados - Fundação Bradesco</li>
+                            <li>Implementação Banco de Dados - Fundação Bradesco</li>
+                            <li>Introduction to Programming using JavaScript - Dio</li>
+                            <li>SharePoint - Fundação Bradesco</li>
+                            <li>Network Defense - Cisco</li>
+                            <li>Introduction to Cybersecurity - Cisco</li>
+                            <li>+14 outras certificações em Banco de Dados e Cibersegurança</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Portfólio (antiga Projetos) -->
+        <section id="portfolio">
+            <div class="container">
+                <h2>Portfólio</h2>
+                <!-- Container para os cards de projeto -->
+                <div class="cards-container">
+                    <div class="card">
+                        <img src="images/alfabeto-libras.png" alt="Imagem do projeto Alfabeto em Libras">
+                        <div class="card-content">
+                            <h3>Alfabeto em Libras</h3>
+                            <p>Um site interativo que traduz letras para seu respectivo sinal na Língua Brasileira de Sinais (Libras) através de uma barra de pesquisa.</p>
+                            <a href="https://github.com/Antonini19/alfabetolibras.github" class="btn-projeto" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Contato com o formulário -->
+        <section id="contato">
+            <div class="container">
+                <h2>Contato</h2>
+                <p>Preencha o formulário abaixo para entrar em contato.</p>
+                
+                <!-- Formulário de Contato -->
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="assunto">Assunto</label>
+                        <input type="text" id="assunto" name="assunto">
+                    </div>
+                    <div class="form-group">
+                        <label for="obs">Observação</label>
+                        <textarea id="obs" name="obs" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé da página -->
+    <footer>
+        <p>&copy; 2025 - Leonardo Antonini RU:4973328. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Link para o arquivo JavaScript externo. O 'defer' não é necessário aqui pois o script já está no final do body -->
+    <script src="script.js"></script>
+</body>
+</html>
